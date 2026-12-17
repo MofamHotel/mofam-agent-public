@@ -1,0 +1,229 @@
+{
+  "host": {
+    "displayName": "Mofam Hotel & Apartments",
+    "identifier": "did:web:mofamhotelandapartment.com"
+  },
+  "trustManifest": {
+    "identity": "did:web:mofamhotelandapartment.com",
+    "identityType": "did",
+    "didDocument": "https://mofamhotelandapartment.com/.well-known/did.json",
+    "provenance": {
+      "publisher": "Mofam Hotel & Apartments",
+      "sourceRepository": "https://github.com/MofamHotel/mofam-agent-public",
+      "sourceOrganization": "https://github.com/MofamHotel",
+      "verifiedAt": "2026-12-16T00:00:00Z",
+      "attestation": "self-attested-domain-control"
+    },
+    "attestations": [
+      {
+        "type": "DomainControl",
+        "domain": "mofamhotelandapartment.com",
+        "verified": true
+      }
+    ],
+    "signature": {
+      "type": "Ed25519",
+      "created": "2026-12-16T00:00:00Z",
+      "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+      "keyDirectory": "https://mofamhotelandapartment.com/.well-known/http-message-signatures-directory"
+    }
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:mcp",
+      "displayName": "Mofam Hotel & Apartments MCP Server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://mofamhotelandapartment.com/mcp/server-card",
+      "description": "Search rooms, check availability, start a booking and contact Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria over MCP.",
+      "capabilities": [
+        "get_hotel_info",
+        "search_rooms",
+        "check_availability",
+        "start_booking",
+        "send_contact_message"
+      ],
+      "representativeQueries": [
+        "find a hotel room in Osogbo for two guests this weekend",
+        "book a serviced apartment at Mofam Hotel & Apartments",
+        "what is the phone number and address for Mofam Hotel in Osogbo",
+        "check room availability and prices at Mofam Hotel & Apartments"
+      ],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:816f106e45298226571ac4ffbaadf67e1b30a788792887359a74259251d562d4",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "FaP2fpY-xP6wn-MGG1yfMuIsgmw95kf0yTpiMUF_os0loXEYovYAjyaCcQXBIHbz1aKYAIrIvRvWOL-vYVVSCQ"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:skill",
+      "displayName": "Mofam Hotel Booking Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md",
+      "description": "Agent skill describing how to help guests search rooms, check availability and book or contact Mofam Hotel & Apartments.",
+      "capabilities": [
+        "search_rooms",
+        "check_availability",
+        "start_booking",
+        "send_contact_message"
+      ],
+      "representativeQueries": [
+        "help me book a room at Mofam Hotel & Apartments in Osogbo",
+        "compare Mofam Hotel room types and nightly rates"
+      ],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:3bbdcd275cd0c2fbdfbc6a4cb85cac07d2ea678ec69ab103fb1548d012b835ae",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "Mrwhl1o4IZTovkBAkvL6s3tGWhuOCjLBAtYx2E176XeYpRO5p0LOuGstzV-l5f5FmtPgMWaREl4OEjarnjf-Dg"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:booking-skill",
+      "displayName": "Mofam Hotel Booking Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-booking/SKILL.md",
+      "description": "Focused skill for comparing room types, nightly rates and booking handoff at Mofam Hotel & Apartments.",
+      "capabilities": ["search_rooms", "check_availability", "start_booking"],
+      "representativeQueries": [
+        "book a room at Mofam Hotel & Apartments this weekend",
+        "compare Mofam Hotel room rates for two guests"
+      ],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:56cda0e8488648798b037b355d688607bf8fbfa5b43f3afa1ba999e5ae3e4782",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "9gEoiANjKX8lmwwCbvzHcHdZthIC6_gHWHeGDLP7aqCYkAiouyazgLeVkTIDWiVeus4rhIPOdeZ0OMZdtpiiAg"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:services-skill",
+      "displayName": "Mofam Hotel Services Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md",
+      "description": "Skill for spa and wellness, fitness center, valet parking, dining, events and business facilities.",
+      "capabilities": ["get_hotel_info"],
+      "representativeQueries": [
+        "does Mofam Hotel & Apartments have a spa and fitness center",
+        "Mofam Hotel valet parking and dining services in Osogbo"
+      ],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:625d36792e43f2e056eb7769f4c78bddb5d40347faf12142d688ae6dfbbabf5b",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "EpOf3yGwSq-lsL3US3CDzbPNh-8b8IOqe5qjUNEVz3d9uN3rm3HPPH1okDKSEW-PcLUbs9cj5OZRmJvBTV-xDw"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:contact-skill",
+      "displayName": "Mofam Hotel Contact Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md",
+      "description": "Skill for contact details, address, directions and guest inquiries.",
+      "capabilities": ["get_hotel_info", "send_contact_message"],
+      "representativeQueries": [
+        "what is the phone number and address for Mofam Hotel & Apartments",
+        "send an inquiry to Mofam Hotel & Apartments in Osogbo"
+      ],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:b7fdf323a9e3786e7d7305c57ae9a46ab3a4ed2f8392ff8f592eec200885bc77",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "jg4vbmTVPONLXFC7xn717wWrsYTd6M9AlxNBlfQzQOnXGtVkF7VRxz9iISmB3FJ90nGq_y4lz5hLKjJx1O3fBA"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:openapi",
+      "displayName": "Mofam Hotel & Apartments OpenAPI Specification",
+      "type": "application/openapi+json",
+      "url": "https://mofamhotelandapartment.com/openapi.json",
+      "description": "OpenAPI 3.1 specification for the Mofam Hotel & Apartments API and MCP surface.",
+      "capabilities": ["search_rooms", "check_availability", "start_booking"],
+      "representativeQueries": ["Mofam Hotel & Apartments API specification"],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:72d6a9a09887d464bd6b509456fff560bc46226f8458d9563cf051e0bc24e1d1",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "zQE_2O_ksuZfQtHXkb0WXKqEsgoWorfKqrYUbdavXEnqH5miGLFbFOkUgOeZOE8Hby5kqjpBSASLS5bpmQg6Cw"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:agent-card",
+      "displayName": "Mofam Hotel & Apartments A2A Agent Card",
+      "type": "application/json",
+      "url": "https://mofamhotelandapartment.com/.well-known/agent-card.json",
+      "description": "Agent-to-Agent card describing Mofam Hotel & Apartments skills and capabilities.",
+      "capabilities": ["mofam-hotel-booking", "mofam-hotel-services", "mofam-hotel-contact"],
+      "representativeQueries": ["find a hotel in Osogbo with an agent"],
+      "trustManifest": {
+        "identity": "did:web:mofamhotelandapartment.com",
+        "identityType": "did",
+        "provenance": {
+          "publisher": "Mofam Hotel & Apartments",
+          "source": "https://github.com/MofamHotel/mofam-agent-public",
+          "verifiedAt": "2026-12-16T00:00:00Z"
+        },
+        "entryDigest": "sha256:5081d45b56fbfd4743fd34268e86b52d19d4653475d8dae4c2d6d6b1a285c605",
+        "signature": {
+          "type": "Ed25519",
+          "verificationMethod": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+          "proofValue": "GKiA_1mNVLdnVTJ1mCdXHo4l6gBBUh90csC0_mH_gGF0vhn-WodI6lawOdpoVTXwTQP4MYtWIxECYxIqiMW6BA"
+        }
+      }
+    }
+  ]
+}

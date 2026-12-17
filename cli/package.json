@@ -1,0 +1,41 @@
+{
+  "name": "mofam-hotel-cli",
+  "version": "1.0.0",
+  "description": "Command line interface for Mofam Hotel & Apartments in Osogbo, Nigeria: hotel info, rooms, availability guidance, booking handoff, contact handoff and NLWeb ask.",
+  "type": "module",
+  "bin": {
+    "mofam-hotel": "./index.js",
+    "mofam-hotel-cli": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "homepage": "https://mofamhotelandapartment.com/cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MofamHotel/mofam-agent-public.git",
+    "directory": "cli"
+  },
+  "bugs": {
+    "url": "https://github.com/MofamHotel/mofam-agent-public/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mofam",
+    "mofam-hotel",
+    "mofam-hotel-cli",
+    "hotel",
+    "booking",
+    "serviced-apartments",
+    "osogbo",
+    "nigeria",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

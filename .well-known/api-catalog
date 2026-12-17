@@ -1,0 +1,54 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://mofamhotelandapartment.com/mcp",
+      "item": [
+        {
+          "href": "https://mofamhotelandapartment.com/mcp/server-card",
+          "type": "application/mcp-server-card+json",
+          "title": "Mofam Hotel & Apartments MCP Server Card"
+        },
+        {
+          "href": "https://mofamhotelandapartment.com/.well-known/mcp/server-card.json",
+          "type": "application/mcp-server-card+json",
+          "title": "Mofam Hotel & Apartments Well-Known MCP Server Card"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mofamhotelandapartment.com/docs/mcp",
+      "item": [
+        {
+          "href": "https://mofamhotelandapartment.com/docs/mcp",
+          "type": "text/html",
+          "title": "Mofam Hotel & Apartments MCP Server Documentation"
+        },
+        {
+          "href": "https://mofamhotelandapartment.com/docs/mcp.md",
+          "type": "text/markdown",
+          "title": "Mofam Hotel & Apartments MCP Server Documentation (Markdown)"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mofamhotelandapartment.com/openapi.json",
+      "item": [
+        {
+          "href": "https://mofamhotelandapartment.com/openapi.json",
+          "type": "application/openapi+json",
+          "title": "Mofam Hotel & Apartments OpenAPI Specification"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mofamhotelandapartment.com/.well-known/agent-card.json",
+      "item": [
+        {
+          "href": "https://mofamhotelandapartment.com/.well-known/agent-card.json",
+          "type": "application/json",
+          "title": "Mofam Hotel & Apartments A2A Agent Card"
+        }
+      ]
+    }
+  ]
+}

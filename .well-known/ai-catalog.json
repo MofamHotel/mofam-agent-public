@@ -1,0 +1,69 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Mofam Hotel & Apartments",
+    "identifier": "did:web:mofamhotelandapartment.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:mcp",
+      "displayName": "Mofam Hotel & Apartments MCP Server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://mofamhotelandapartment.com/mcp/server-card"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:skill",
+      "displayName": "Mofam Hotel Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:booking-skill",
+      "displayName": "Mofam Hotel Booking Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-booking/SKILL.md"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:services-skill",
+      "displayName": "Mofam Hotel Services Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:contact-skill",
+      "displayName": "Mofam Hotel Contact Skill",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:openapi",
+      "displayName": "Mofam Hotel & Apartments OpenAPI Specification",
+      "type": "application/openapi+json",
+      "url": "https://mofamhotelandapartment.com/openapi.json"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:agent-card",
+      "displayName": "Mofam Hotel & Apartments A2A Agent Card",
+      "type": "application/json",
+      "url": "https://mofamhotelandapartment.com/.well-known/agent-card.json"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:agent-auth",
+      "displayName": "Mofam Hotel & Apartments Agent Authentication Guide",
+      "type": "text/markdown",
+      "url": "https://mofamhotelandapartment.com/auth.md"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:schema-feed",
+      "displayName": "Mofam Hotel & Apartments Schema Feed",
+      "type": "application/json",
+      "url": "https://mofamhotelandapartment.com/schema-feed.jsonl"
+    },
+    {
+      "identifier": "urn:air:mofamhotelandapartment.com:mofam-hotel:plugin",
+      "displayName": "Mofam Hotel Agent Plugin",
+      "type": "application/json",
+      "url": "https://mofamhotelandapartment.com/plugin.json"
+    }
+  ]
+}

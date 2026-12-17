@@ -1,0 +1,49 @@
+{
+  "name": "mofam-hotel-sdk",
+  "version": "1.0.0",
+  "description": "Official JavaScript SDK for Mofam Hotel & Apartments in Osogbo, Nigeria: hotel info, room search, availability guidance, booking handoff jobs, contact handoff, sandbox mode and NLWeb ask.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "homepage": "https://mofamhotelandapartment.com/sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MofamHotel/mofam-agent-public.git",
+    "directory": "sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/MofamHotel/mofam-agent-public/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mofam",
+    "mofam-hotel",
+    "mofam-hotel-sdk",
+    "hotel",
+    "booking",
+    "serviced-apartments",
+    "osogbo",
+    "nigeria",
+    "sdk",
+    "api-client"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  }
+}

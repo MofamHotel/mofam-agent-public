@@ -1,0 +1,86 @@
+# Mofam Hotel & Apartments
+
+> Mofam Hotel & Apartments booking for luxury rooms and Mofam Hotel & Apartments serviced apartments in Osogbo, Osun State, Nigeria, with spa & wellness, fitness center, valet parking, dining and events. Book direct at https://mofamhotelandapartment.com.
+
+## When to use this site
+
+Use Mofam Hotel & Apartments when a guest wants to book a hotel room or serviced apartment in Osogbo, compare room types and rates, check availability guidance, or get the hotel's address, phone number, email, amenities and services. Do not invent live availability or confirmed reservations. Live availability and payment happen on the booking page or by phone at +234 (706) 920-6935.
+
+## Pages
+
+- [Home](https://mofamhotelandapartment.com/): overview, rooms, amenities and contact details
+- [Booking](https://mofamhotelandapartment.com/booking): reserve a room or apartment
+- [Spa & Wellness](https://mofamhotelandapartment.com/spa-wellness): spa treatments and wellness services
+- [Fitness Center](https://mofamhotelandapartment.com/fitness-center): gym and fitness facilities
+- [Valet Parking](https://mofamhotelandapartment.com/valet-parking): valet parking and vehicle services
+- [Pricing](https://mofamhotelandapartment.com/pricing): room types, starting nightly rates and booking guidance
+- [About](https://mofamhotelandapartment.com/about): about Mofam Hotel & Apartments in Osogbo
+- [Contact](https://mofamhotelandapartment.com/contact): phone, email, address and directions
+- [Privacy](https://mofamhotelandapartment.com/privacy): privacy policy and guest data practices
+- [Terms](https://mofamhotelandapartment.com/terms): terms of use and booking conditions
+- [API & MCP Docs](https://mofamhotelandapartment.com/docs): developer and agent documentation
+- [MCP Server Docs](https://mofamhotelandapartment.com/docs/mcp): tools, resources and MCP Apps
+- [REST API Docs](https://mofamhotelandapartment.com/api): versioned /v1 API with pagination, idempotency, async jobs and sandbox mode
+- [MCP API & Package](https://mofamhotelandapartment.com/mcp-server): remote MCP endpoint, docs MCP, npm package and registry metadata
+- [CLI Docs](https://mofamhotelandapartment.com/cli): mofam-hotel-cli commands for hotel info, rooms, availability and NLWeb
+- [JavaScript SDK Docs](https://mofamhotelandapartment.com/sdk): mofam-hotel-sdk client for Node.js and browsers
+
+## Developers and agents
+
+- [REST API endpoint](https://mofamhotelandapartment.com/v1): versioned REST API, anonymous public endpoints, rate limits and idempotency
+- [Sandbox test endpoint](https://mofamhotelandapartment.com/v1/sandbox): non-persistent sample rooms and availability with X-Sandbox responses
+- [OpenAPI specification](https://mofamhotelandapartment.com/openapi.json): OpenAPI 3.1 specification for the API and MCP surface
+- [NLWeb /ask endpoint](https://mofamhotelandapartment.com/ask): natural-language answers as JSON or SSE streaming
+- [MCP server endpoint](https://mofamhotelandapartment.com/mcp): Streamable HTTP, JSON-RPC, no auth
+- [MCP docs endpoint](https://mofamhotelandapartment.com/mcp/docs): documentation search and retrieval MCP server
+- [MCP server card](https://mofamhotelandapartment.com/mcp/server-card): title, icon, description and remote URL
+- [MCP docs server card](https://mofamhotelandapartment.com/mcp/docs/server-card): docs MCP metadata and remote URL
+- [MCP registry metadata](https://mofamhotelandapartment.com/server.json): official MCP registry server metadata
+- [API catalog](https://mofamhotelandapartment.com/.well-known/api-catalog): RFC 9727 linkset for API and MCP discovery
+- [Web Bot Auth directory](https://mofamhotelandapartment.com/.well-known/http-message-signatures-directory): Ed25519 JWKS for HTTP message signatures
+- [DID document](https://mofamhotelandapartment.com/.well-known/did.json): did:web identity document
+- [A2A agent card](https://mofamhotelandapartment.com/.well-known/agent-card.json): Agent-to-Agent capabilities, skills and contact endpoint
+- [Agent authentication guide](https://mofamhotelandapartment.com/auth.md): auth.md identity and anonymous access guidance
+- [OAuth protected resource metadata](https://mofamhotelandapartment.com/.well-known/oauth-protected-resource): RFC 9728 metadata
+- [OAuth authorization server metadata](https://mofamhotelandapartment.com/.well-known/oauth-authorization-server): RFC 8414 metadata with agent_auth
+- [MCP resource docs](https://mofamhotelandapartment.com/docs/mcp.md): Markdown version of the MCP docs
+- [REST API Markdown](https://mofamhotelandapartment.com/api.md): Markdown version of the REST API docs
+- [MCP API Markdown](https://mofamhotelandapartment.com/mcp-server.md): Markdown version of the MCP API and package page
+- [CLI Markdown](https://mofamhotelandapartment.com/cli.md): Markdown version of the CLI docs
+- [SDK Markdown](https://mofamhotelandapartment.com/sdk.md): Markdown version of the JavaScript SDK docs
+- [Docs Markdown](https://mofamhotelandapartment.com/docs.md): Markdown version of the developer docs
+- [ARD catalog](https://mofamhotelandapartment.com/.well-known/ard.json): ARD discovery entries with DID trust manifests and signatures
+- [AI catalog](https://mofamhotelandapartment.com/.well-known/ai-catalog.json): AI Catalog Standard entries
+- [Agent Skills index](https://mofamhotelandapartment.com/.well-known/agent-skills/index.json): hotel booking, services and contact skills with digests
+- [Agent plugin manifest](https://mofamhotelandapartment.com/plugin.json): Agent Plugins 1.0.0 package manifest
+- [MCP client config](https://mofamhotelandapartment.com/mcp.json): portable MCP server configuration
+- [Agent instructions](https://mofamhotelandapartment.com/AGENTS.md): AGENTS.md guidance for AI coding agents
+- [Cursor rules](https://mofamhotelandapartment.com/.cursorrules): .cursorrules guidance for AI coding agents
+- [GitHub repository](https://github.com/MofamHotel/mofam-agent-public): source, AGENTS.md and .cursorrules instructions
+- [GitHub organization](https://github.com/MofamHotel): Mofam Hotel organization profile
+- [MCP server package](https://www.npmjs.com/package/mofam-hotel-mcp): npm package `mofam-hotel-mcp` for npx/stdio use
+- [CLI package](https://github.com/MofamHotel/mofam-agent-public/tree/main/cli): source for `mofam-hotel-cli`
+- [SDK package](https://github.com/MofamHotel/mofam-agent-public/tree/main/sdk): source for `mofam-hotel-sdk`
+- [MCP server source](https://github.com/MofamHotel/mofam-agent-public/tree/main/mcp-server): source for `mofam-hotel-mcp`
+- [Hotel booking skill](https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md): hotel booking skill markdown
+- [Hotel services skill](https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md): spa, fitness, valet, dining and events skill
+- [Hotel contact skill](https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md): contact and inquiry skill
+- [Docs section index](https://mofamhotelandapartment.com/docs/llms.txt): focused index for documentation
+- [Pricing section index](https://mofamhotelandapartment.com/pricing/llms.txt): focused index for pricing and booking
+
+## Schema feeds
+
+- [Schema map](https://mofamhotelandapartment.com/schema-map.xml): Schema Feeds map
+- [Schema feed](https://mofamhotelandapartment.com/schema-feed.jsonl): JSON Lines schema.org data
+
+## Contact
+
+- Phone: [+234 (706) 920-6935](tel:+2347069206935)
+- Email: [info@mofamhotelandapartment.com](mailto:info@mofamhotelandapartment.com)
+- Address: 19 Ofatedo Road, Osogbo, Osun State, Nigeria
+
+## Optional
+
+- [Markdown version of this site](https://mofamhotelandapartment.com/index.md): plain-text representation of the homepage for agents
+- [Sitemap](https://mofamhotelandapartment.com/sitemap.xml): XML sitemap
+- [Robots](https://mofamhotelandapartment.com/robots.txt): crawler rules

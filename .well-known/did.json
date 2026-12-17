@@ -1,0 +1,43 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:mofamhotelandapartment.com",
+  "alsoKnownAs": [
+    "https://mofamhotelandapartment.com/"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:mofamhotelandapartment.com",
+      "publicKeyJwk": {
+        "kid": "mofam-web-bot-auth-2026",
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "Ga4XPX7PAlWjZ2kvNhczr-jEcw_Wb1H1WH3ICp29KiY",
+        "alg": "Ed25519",
+        "use": "sig"
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026"
+  ],
+  "assertionMethod": [
+    "did:web:mofamhotelandapartment.com#mofam-web-bot-auth-2026"
+  ],
+  "service": [
+    {
+      "id": "did:web:mofamhotelandapartment.com#website",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://mofamhotelandapartment.com/"
+    },
+    {
+      "id": "did:web:mofamhotelandapartment.com#mcp",
+      "type": "McpServer",
+      "serviceEndpoint": "https://mofamhotelandapartment.com/mcp"
+    }
+  ]
+}

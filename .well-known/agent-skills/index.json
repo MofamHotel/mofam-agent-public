@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "mofam-hotel",
+      "description": "Search rooms, check availability, start bookings and contact Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria.",
+      "type": "skill-md",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md",
+      "digest": "sha256:01c9f30bea4489b2f53d62e83cd4b5ed379a353b1887607298929e3ca678914a"
+    },
+    {
+      "name": "mofam-hotel-booking",
+      "description": "Search room types, compare starting nightly rates in NGN, check availability guidance and hand a guest to Mofam Hotel & Apartments booking in Osogbo, Nigeria.",
+      "type": "skill-md",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-booking/SKILL.md",
+      "digest": "sha256:c4adb4c6f4342c698b1f1986251f55dce06705d6030ebbb7c08de8777d251f72"
+    },
+    {
+      "name": "mofam-hotel-services",
+      "description": "Answer guest questions about Mofam Hotel & Apartments services in Osogbo, Nigeria: spa and wellness, fitness center, valet parking, dining, events and business facilities.",
+      "type": "skill-md",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md",
+      "digest": "sha256:163e5317404413fc1b7c1ffa7680e7c851de5147ddb336a8d00d44d8c68f4994"
+    },
+    {
+      "name": "mofam-hotel-contact",
+      "description": "Get Mofam Hotel & Apartments contact details, address, phone, email and social profiles in Osogbo, Nigeria, and send a guest-confirmed inquiry.",
+      "type": "skill-md",
+      "url": "https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md",
+      "digest": "sha256:0bc4df0670ee34102d48b9d6c3f07f4cd0646940e4f1acb84393f0767e31937e"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mofamhotelandapartment/mofam-hotel",
+  "title": "Mofam Hotel & Apartments",
+  "description": "Mofam Hotel & Apartments booking, room search, availability guidance, serviced apartments and contact tools in Osogbo, Nigeria, with structured output schemas and a companion documentation MCP server.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mofamhotelandapartment.com/mcp-server",
+  "icons": [
+    {
+      "src": "https://mofamhotelandapartment.com/mofam.webp",
+      "mimeType": "image/webp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/MofamHotel/mofam-agent-public",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mofamhotelandapartment.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "mofam-hotel-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

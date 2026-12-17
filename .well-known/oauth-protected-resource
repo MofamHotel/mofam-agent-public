@@ -1,0 +1,16 @@
+{
+  "resource": "https://mofamhotelandapartment.com/v1",
+  "resource_name": "Mofam Hotel & Apartments REST API",
+  "resource_logo_uri": "https://mofamhotelandapartment.com/mofam.webp",
+  "authorization_servers": [
+    "https://mofamhotelandapartment.com"
+  ],
+  "bearer_methods_supported": [
+    "header"
+  ],
+  "scopes_supported": [
+    "hotel.read",
+    "booking.handoff",
+    "contact.send"
+  ]
+}

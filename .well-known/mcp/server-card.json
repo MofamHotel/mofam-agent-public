@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.mofamhotelandapartment/mofam-hotel",
+  "title": "Mofam Hotel & Apartments",
+  "description": "Hotel booking, room search, availability and contact tools for Mofam Hotel & Apartments, Osogbo, with structured output schemas and MCP Apps resources.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mofamhotelandapartment.com/mcp-server",
+  "icons": [
+    {
+      "src": "https://mofamhotelandapartment.com/mofam.webp",
+      "mimeType": "image/webp"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mofamhotelandapartment.com/mcp"
+    }
+  ]
+}

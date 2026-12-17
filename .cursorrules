@@ -1,0 +1,28 @@
+Use Mofam Hotel & Apartments REST API, MCP, CLI, SDK, or docs when working on hotel booking, room search, availability, contact details and agent discovery.
+
+Public endpoints:
+- Website: https://mofamhotelandapartment.com/
+- REST API: https://mofamhotelandapartment.com/v1
+- REST API docs: https://mofamhotelandapartment.com/api
+- Sandbox: https://mofamhotelandapartment.com/v1/sandbox
+- MCP: https://mofamhotelandapartment.com/mcp
+- MCP docs: https://mofamhotelandapartment.com/docs/mcp
+- MCP API and package: https://mofamhotelandapartment.com/mcp-server
+- Docs MCP: https://mofamhotelandapartment.com/mcp/docs
+- CLI: https://mofamhotelandapartment.com/cli
+- SDK: https://mofamhotelandapartment.com/sdk
+- Server card: https://mofamhotelandapartment.com/mcp/server-card
+- Docs: https://mofamhotelandapartment.com/docs
+- OpenAPI specification: https://mofamhotelandapartment.com/openapi.json
+- MCP registry metadata: https://mofamhotelandapartment.com/server.json
+- A2A agent card: https://mofamhotelandapartment.com/.well-known/agent-card.json
+- Agent auth guide: https://mofamhotelandapartment.com/auth.md
+- Agent Plugins manifest: https://mofamhotelandapartment.com/plugin.json
+- MCP client config: https://mofamhotelandapartment.com/mcp.json
+- Pricing: https://mofamhotelandapartment.com/pricing
+- Privacy: https://mofamhotelandapartment.com/privacy
+- llms.txt: https://mofamhotelandapartment.com/llms.txt
+- ARD catalog: https://mofamhotelandapartment.com/.well-known/ard.json
+- Public agent repository: https://github.com/MofamHotel/mofam-agent-public
+
+Read AGENTS.md and the website source before changing booking, payment or MCP behavior. Do not invent live availability or confirm reservations; use the booking page https://mofamhotelandapartment.com/booking or call +2347069206935.

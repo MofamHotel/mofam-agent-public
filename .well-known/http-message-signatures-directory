@@ -1,0 +1,14 @@
+{
+  "keys": [
+    {
+      "kid": "mofam-web-bot-auth-2026",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "Ga4XPX7PAlWjZ2kvNhczr-jEcw_Wb1H1WH3ICp29KiY",
+      "alg": "Ed25519",
+      "use": "sig",
+      "nbf": 1767225600,
+      "exp": 1893456000
+    }
+  ]
+}

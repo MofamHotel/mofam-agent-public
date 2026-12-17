@@ -1,0 +1,83 @@
+{
+  "name": "Mofam Hotel & Apartments Booking Agent",
+  "description": "Agent for Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria. Provides hotel contact details, room types and starting rates in Naira, availability guidance, booking handoff links and guest inquiry support.",
+  "version": "1.0.0",
+  "protocolVersion": "1.0",
+  "url": "https://mofamhotelandapartment.com/mcp",
+  "supportedInterfaces": [
+    {
+      "url": "https://mofamhotelandapartment.com/mcp",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Mofam Hotel & Apartments",
+    "url": "https://mofamhotelandapartment.com/"
+  },
+  "documentationUrl": "https://mofamhotelandapartment.com/docs/mcp",
+  "iconUrl": "https://mofamhotelandapartment.com/mofam.webp",
+  "contact": {
+    "email": "info@mofamhotelandapartment.com",
+    "phone": "+2347069206935",
+    "url": "https://mofamhotelandapartment.com/contact"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false,
+    "extendedAgentCard": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "hotel-information",
+      "name": "Hotel information and contact details",
+      "description": "Look up Mofam Hotel & Apartments address, phone number, email, amenities, services and room summary in Osogbo, Osun State, Nigeria.",
+      "tags": ["hotel", "contact", "osogbo", "osun", "nigeria", "mofam"],
+      "examples": [
+        "What is the phone number and address for Mofam Hotel & Apartments in Osogbo?",
+        "What amenities and services does Mofam Hotel & Apartments offer?"
+      ],
+      "inputModes": ["text/plain"],
+      "outputModes": ["application/json", "text/plain"]
+    },
+    {
+      "id": "room-search-and-booking-handoff",
+      "name": "Room search and booking handoff",
+      "description": "Compare Mofam Hotel & Apartments room types, starting nightly rates in NGN and maximum guest counts, then hand the guest to the booking page with dates and guests pre-filled.",
+      "tags": ["hotel", "booking", "rooms", "serviced-apartments", "rates"],
+      "examples": [
+        "Find a room at Mofam Hotel & Apartments in Osogbo for two guests this weekend.",
+        "Compare Mofam Hotel room types and starting rates for a family of four."
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["application/json", "text/plain"]
+    },
+    {
+      "id": "availability-guidance",
+      "name": "Availability guidance",
+      "description": "Provide live availability guidance for check-in and check-out dates with guest count and return a pre-filled booking URL or phone fallback. Never invent live inventory or confirm a reservation.",
+      "tags": ["hotel", "availability", "booking", "osogbo"],
+      "examples": [
+        "Check availability guidance for Mofam Hotel & Apartments from 2026-12-20 to 2026-12-22 for 2 guests."
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["application/json", "text/plain"]
+    },
+    {
+      "id": "contact-inquiry",
+      "name": "Contact inquiry",
+      "description": "Send a guest inquiry to Mofam Hotel & Apartments after confirming the guest's name, email and message.",
+      "tags": ["hotel", "contact", "inquiry", "support"],
+      "examples": [
+        "Send an inquiry to Mofam Hotel & Apartments about an event booking."
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["application/json", "text/plain"]
+    }
+  ],
+  "securitySchemes": {},
+  "securityRequirements": []
+}

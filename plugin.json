@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mofam-hotel",
+  "version": "1.0.0",
+  "description": "Agent plugin for Mofam Hotel & Apartments booking and serviced apartments in Osogbo, Nigeria: search rooms, check availability, start bookings and prepare contact handoffs through the remote MCP server and docs MCP.",
+  "author": {
+    "name": "Mofam Hotel & Apartments",
+    "email": "info@mofamhotelandapartment.com",
+    "url": "https://mofamhotelandapartment.com/"
+  },
+  "homepage": "https://mofamhotelandapartment.com/docs",
+  "repository": "https://github.com/MofamHotel/mofam-agent-public",
+  "license": "MIT",
+  "keywords": [
+    "mofam",
+    "mofam-hotel",
+    "mofam-hotel-booking",
+    "hotel",
+    "booking",
+    "serviced-apartments",
+    "osogbo",
+    "nigeria",
+    "mcp"
+  ]
+}

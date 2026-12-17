@@ -1,0 +1,60 @@
+# Mofam Hotel & Apartments Docs
+
+> Focused index for developers and agents integrating with Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria.
+
+## Start here
+
+- [API & MCP documentation](https://mofamhotelandapartment.com/docs): endpoints, quick start, discovery files
+- [REST API documentation](https://mofamhotelandapartment.com/api): /v1 endpoints, idempotency, async jobs and sandbox
+- [MCP API and package](https://mofamhotelandapartment.com/mcp-server): product and docs MCP endpoints, server cards and registry metadata
+- [CLI documentation](https://mofamhotelandapartment.com/cli): mofam-hotel command reference and examples
+- [JavaScript SDK documentation](https://mofamhotelandapartment.com/sdk): mofam-hotel-sdk methods for Node.js and browsers
+- [OpenAPI specification](https://mofamhotelandapartment.com/openapi.json): OpenAPI 3.1 API and MCP surface
+- [Sandbox test endpoint](https://mofamhotelandapartment.com/v1/sandbox): non-persistent sample rooms and availability
+- [MCP server documentation](https://mofamhotelandapartment.com/docs/mcp): tools, resources, MCP Apps UI, errors
+- [MCP endpoint](https://mofamhotelandapartment.com/mcp): Streamable HTTP JSON-RPC 2.0, no auth
+- [MCP docs endpoint](https://mofamhotelandapartment.com/mcp/docs): documentation search and retrieval MCP
+- [MCP server card](https://mofamhotelandapartment.com/mcp/server-card): registry metadata and remote URL
+- [Markdown docs](https://mofamhotelandapartment.com/docs.md): plain Markdown twin of /docs
+- [Markdown MCP docs](https://mofamhotelandapartment.com/docs/mcp.md): plain Markdown twin of /docs/mcp
+- [Markdown REST API docs](https://mofamhotelandapartment.com/api.md): plain Markdown twin of /api
+- [Markdown MCP API docs](https://mofamhotelandapartment.com/mcp-server.md): plain Markdown twin of /mcp-server
+- [Markdown CLI docs](https://mofamhotelandapartment.com/cli.md): plain Markdown twin of /cli
+- [Markdown SDK docs](https://mofamhotelandapartment.com/sdk.md): plain Markdown twin of /sdk
+
+## Package metadata
+
+- [MCP server registry metadata](https://mofamhotelandapartment.com/server.json)
+- [Agent plugin manifest](https://mofamhotelandapartment.com/plugin.json)
+- [MCP client config](https://mofamhotelandapartment.com/mcp.json)
+- [CLI source package](https://github.com/MofamHotel/mofam-agent-public/tree/main/cli): `mofam-hotel-cli`
+- [SDK source package](https://github.com/MofamHotel/mofam-agent-public/tree/main/sdk): `mofam-hotel-sdk`
+- [MCP server source package](https://github.com/MofamHotel/mofam-agent-public/tree/main/mcp-server): `mofam-hotel-mcp`
+
+## Discovery and authentication
+
+- [A2A agent card](https://mofamhotelandapartment.com/.well-known/agent-card.json)
+- [Agent authentication guide](https://mofamhotelandapartment.com/auth.md)
+- [OAuth protected resource metadata](https://mofamhotelandapartment.com/.well-known/oauth-protected-resource)
+- [OAuth authorization server metadata](https://mofamhotelandapartment.com/.well-known/oauth-authorization-server)
+- [ARD catalog](https://mofamhotelandapartment.com/.well-known/ard.json)
+- [AI catalog](https://mofamhotelandapartment.com/.well-known/ai-catalog.json)
+- [Agent Skills index](https://mofamhotelandapartment.com/.well-known/agent-skills/index.json)
+- [Agent plugin manifest](https://mofamhotelandapartment.com/plugin.json)
+- [MCP client config](https://mofamhotelandapartment.com/mcp.json)
+- [llms.txt](https://mofamhotelandapartment.com/llms.txt)
+- [GitHub repository](https://github.com/MofamHotel/mofam-agent-public)
+
+## Data and trust
+
+- [Pricing](https://mofamhotelandapartment.com/pricing)
+- [Pricing Markdown](https://mofamhotelandapartment.com/pricing.md)
+- [Pricing section index](https://mofamhotelandapartment.com/pricing/llms.txt)
+- [Privacy policy](https://mofamhotelandapartment.com/privacy)
+- [Terms](https://mofamhotelandapartment.com/terms)
+- [Schema map](https://mofamhotelandapartment.com/schema-map.xml)
+- [Schema feed](https://mofamhotelandapartment.com/schema-feed.jsonl)
+
+## When to use
+
+Use these resources when a guest wants to find a hotel room or serviced apartment in Osogbo, compare rates, check availability guidance, start a booking, or contact Mofam Hotel & Apartments. Do not invent live availability or confirm reservations; direct guests to the booking page or phone.
