@@ -27,6 +27,9 @@
 - [MCP server registry metadata](https://mofamhotelandapartment.com/server.json)
 - [Agent plugin manifest](https://mofamhotelandapartment.com/plugin.json)
 - [MCP client config](https://mofamhotelandapartment.com/mcp.json)
+- [CLI npm package](https://www.npmjs.com/package/mofam-hotel-cli): `mofam-hotel-cli`
+- [SDK npm package](https://www.npmjs.com/package/mofam-hotel-sdk): `mofam-hotel-sdk`
+- [MCP server npm package](https://www.npmjs.com/package/mofam-hotel-mcp): `mofam-hotel-mcp`
 - [CLI source package](https://github.com/MofamHotel/mofam-agent-public/tree/main/cli): `mofam-hotel-cli`
 - [SDK source package](https://github.com/MofamHotel/mofam-agent-public/tree/main/sdk): `mofam-hotel-sdk`
 - [MCP server source package](https://github.com/MofamHotel/mofam-agent-public/tree/main/mcp-server): `mofam-hotel-mcp`

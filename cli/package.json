@@ -4,8 +4,8 @@
   "description": "Command line interface for Mofam Hotel & Apartments in Osogbo, Nigeria: hotel info, rooms, availability guidance, booking handoff, contact handoff and NLWeb ask.",
   "type": "module",
   "bin": {
-    "mofam-hotel": "./index.js",
-    "mofam-hotel-cli": "./index.js"
+    "mofam-hotel": "index.js",
+    "mofam-hotel-cli": "index.js"
   },
   "files": [
     "index.js",

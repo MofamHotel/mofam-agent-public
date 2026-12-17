@@ -2,6 +2,10 @@
 
 Official JavaScript SDK for Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria.
 
+- npm: https://www.npmjs.com/package/mofam-hotel-sdk
+- Docs: https://mofamhotelandapartment.com/sdk
+- Source: https://github.com/MofamHotel/mofam-agent-public/tree/main/sdk
+
 ## Install
 
 ```bash

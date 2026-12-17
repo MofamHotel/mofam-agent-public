@@ -76,9 +76,9 @@ Each tool declares an `outputSchema`, returns matching `structuredContent` and J
 ## REST API, CLI and SDK
 
 - [REST API documentation](https://mofamhotelandapartment.com/api): versioned `/v1` API, rate limits, idempotency, pagination, async jobs, sandbox and NLWeb.
-- [MCP API and package](https://mofamhotelandapartment.com/mcp-server): product MCP, docs MCP, server cards, npm package and registry metadata.
-- [CLI documentation](https://mofamhotelandapartment.com/cli): `mofam-hotel-cli` command reference.
-- [JavaScript SDK documentation](https://mofamhotelandapartment.com/sdk): `mofam-hotel-sdk` client for Node.js and browsers.
+- [MCP API and package](https://mofamhotelandapartment.com/mcp-server): product MCP, docs MCP, server cards, `mofam-hotel-mcp` npm package (https://www.npmjs.com/package/mofam-hotel-mcp) and registry metadata.
+- [CLI documentation](https://mofamhotelandapartment.com/cli): `mofam-hotel-cli` command reference (npm: https://www.npmjs.com/package/mofam-hotel-cli).
+- [JavaScript SDK documentation](https://mofamhotelandapartment.com/sdk): `mofam-hotel-sdk` client for Node.js and browsers (npm: https://www.npmjs.com/package/mofam-hotel-sdk).
 - [REST API Markdown](https://mofamhotelandapartment.com/api.md), [MCP API Markdown](https://mofamhotelandapartment.com/mcp-server.md), [CLI Markdown](https://mofamhotelandapartment.com/cli.md) and [SDK Markdown](https://mofamhotelandapartment.com/sdk.md).
 
 ## Docs MCP server
@@ -91,7 +91,7 @@ The homepage registers five browser tools with `document.modelContext.registerTo
 
 ## Agent plugin and skills
 
-The public GitHub repository https://github.com/MofamHotel/mofam-agent-public (organization: https://github.com/MofamHotel) contains `AGENTS.md`, `.cursorrules`, a `plugin.json` manifest conforming to Agent Plugins 1.0.0, `mcp.json`, and hotel skills. Focused skills: https://mofamhotelandapartment.com/skills/mofam-hotel-booking/SKILL.md, https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md, https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md, and the full https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md. Installable source is also available from the repository and the `mofam-hotel-mcp` npm package (https://www.npmjs.com/package/mofam-hotel-mcp).
+The public GitHub repository https://github.com/MofamHotel/mofam-agent-public (organization: https://github.com/MofamHotel) contains `AGENTS.md`, `.cursorrules`, a `plugin.json` manifest conforming to Agent Plugins 1.0.0, `mcp.json`, and hotel skills. Focused skills: https://mofamhotelandapartment.com/skills/mofam-hotel-booking/SKILL.md, https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md, https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md, and the full https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md. Installable npm packages: `mofam-hotel-mcp` (https://www.npmjs.com/package/mofam-hotel-mcp), `mofam-hotel-cli` (https://www.npmjs.com/package/mofam-hotel-cli) and `mofam-hotel-sdk` (https://www.npmjs.com/package/mofam-hotel-sdk).
 
 ## Discovery files
 

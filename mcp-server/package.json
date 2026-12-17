@@ -4,7 +4,7 @@
   "description": "MCP server for Mofam Hotel & Apartments booking and serviced apartments in Osogbo, Nigeria: room search, availability guidance, booking handoff and contact tools.",
   "type": "module",
   "bin": {
-    "mofam-hotel-mcp": "./index.js"
+    "mofam-hotel-mcp": "index.js"
   },
   "files": [
     "index.js",

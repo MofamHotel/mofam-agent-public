@@ -14,6 +14,9 @@ CLI: https://mofamhotelandapartment.com/cli
 JavaScript SDK: https://mofamhotelandapartment.com/sdk
 OpenAPI specification: https://mofamhotelandapartment.com/openapi.json
 MCP registry metadata: https://mofamhotelandapartment.com/server.json
+MCP npm package: https://www.npmjs.com/package/mofam-hotel-mcp
+CLI npm package: https://www.npmjs.com/package/mofam-hotel-cli
+JavaScript SDK npm package: https://www.npmjs.com/package/mofam-hotel-sdk
 Agent Plugins manifest: https://mofamhotelandapartment.com/plugin.json
 MCP client config: https://mofamhotelandapartment.com/mcp.json
 A2A Agent Card: https://mofamhotelandapartment.com/.well-known/agent-card.json

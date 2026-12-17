@@ -50,7 +50,11 @@ This repository is the public integration and discovery companion to the live we
 | `mofam-hotel-cli` | `cli/` | `npx -y mofam-hotel-cli hotel` |
 | `mofam-hotel-sdk` | `sdk/` | `npm install mofam-hotel-sdk` |
 
-All three packages have `publishConfig.access = "public"`, live documentation homepages, and repository metadata pointing to this repository.
+All three packages have `publishConfig.access = "public"`, live documentation homepages, repository metadata pointing to this repository, and npm links:
+
+- MCP server: https://www.npmjs.com/package/mofam-hotel-mcp
+- CLI: https://www.npmjs.com/package/mofam-hotel-cli
+- SDK: https://www.npmjs.com/package/mofam-hotel-sdk
 
 From a clone of this repository:
 

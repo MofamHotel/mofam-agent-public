@@ -2,6 +2,10 @@
 
 MCP server for Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria.
 
+- npm: https://www.npmjs.com/package/mofam-hotel-mcp
+- Docs: https://mofamhotelandapartment.com/docs/mcp
+- Source: https://github.com/MofamHotel/mofam-agent-public/tree/main/mcp-server
+
 ## Install and run
 
 ```bash

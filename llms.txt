@@ -59,9 +59,11 @@ Use Mofam Hotel & Apartments when a guest wants to book a hotel room or serviced
 - [GitHub repository](https://github.com/MofamHotel/mofam-agent-public): source, AGENTS.md and .cursorrules instructions
 - [GitHub organization](https://github.com/MofamHotel): Mofam Hotel organization profile
 - [MCP server package](https://www.npmjs.com/package/mofam-hotel-mcp): npm package `mofam-hotel-mcp` for npx/stdio use
-- [CLI package](https://github.com/MofamHotel/mofam-agent-public/tree/main/cli): source for `mofam-hotel-cli`
-- [SDK package](https://github.com/MofamHotel/mofam-agent-public/tree/main/sdk): source for `mofam-hotel-sdk`
+- [CLI package](https://www.npmjs.com/package/mofam-hotel-cli): npm package `mofam-hotel-cli` for `mofam-hotel` commands
+- [SDK package](https://www.npmjs.com/package/mofam-hotel-sdk): npm package `mofam-hotel-sdk` for Node.js and browsers
 - [MCP server source](https://github.com/MofamHotel/mofam-agent-public/tree/main/mcp-server): source for `mofam-hotel-mcp`
+- [CLI source](https://github.com/MofamHotel/mofam-agent-public/tree/main/cli): source for `mofam-hotel-cli`
+- [SDK source](https://github.com/MofamHotel/mofam-agent-public/tree/main/sdk): source for `mofam-hotel-sdk`
 - [Hotel booking skill](https://mofamhotelandapartment.com/skills/mofam-hotel/SKILL.md): hotel booking skill markdown
 - [Hotel services skill](https://mofamhotelandapartment.com/skills/mofam-hotel-services/SKILL.md): spa, fitness, valet, dining and events skill
 - [Hotel contact skill](https://mofamhotelandapartment.com/skills/mofam-hotel-contact/SKILL.md): contact and inquiry skill

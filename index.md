@@ -54,6 +54,9 @@ Mofam Hotel & Apartments is a luxury hotel and serviced apartments property at 1
 - [Agent plugin manifest](https://mofamhotelandapartment.com/plugin.json)
 - [Agent instructions AGENTS.md](https://mofamhotelandapartment.com/AGENTS.md)
 - [Cursor rules .cursorrules](https://mofamhotelandapartment.com/.cursorrules)
+- [MCP server npm package](https://www.npmjs.com/package/mofam-hotel-mcp): `mofam-hotel-mcp` for npx/stdio use
+- [CLI npm package](https://www.npmjs.com/package/mofam-hotel-cli): `mofam-hotel-cli` command line client
+- [JavaScript SDK npm package](https://www.npmjs.com/package/mofam-hotel-sdk): `mofam-hotel-sdk` for Node.js and browsers
 - [GitHub repository and AGENTS.md](https://github.com/MofamHotel/mofam-agent-public)
 - [GitHub organization](https://github.com/MofamHotel)
 - [llms.txt](https://mofamhotelandapartment.com/llms.txt)

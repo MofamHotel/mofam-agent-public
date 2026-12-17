@@ -2,6 +2,10 @@
 
 Command line interface for Mofam Hotel & Apartments in Osogbo, Osun State, Nigeria.
 
+- npm: https://www.npmjs.com/package/mofam-hotel-cli
+- Docs: https://mofamhotelandapartment.com/cli
+- Source: https://github.com/MofamHotel/mofam-agent-public/tree/main/cli
+
 ## Run
 
 ```bash
